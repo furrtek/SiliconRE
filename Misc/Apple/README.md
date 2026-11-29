@@ -7,6 +7,8 @@
  * Function: Glue logic
  * Used in: Macintosh computers
 
+Work commissionned by DosFox.
+
 See `Cells\VTI`
 
 # Schematic

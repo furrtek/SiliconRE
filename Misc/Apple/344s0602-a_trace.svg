@@ -26,11 +26,11 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.7"
-     inkscape:cx="3940.3434"
-     inkscape:cy="2622.5363"
+     inkscape:zoom="0.04375"
+     inkscape:cx="10278.509"
+     inkscape:cy="7668.0894"
      inkscape:document-units="mm"
-     inkscape:current-layer="layer2"
+     inkscape:current-layer="layer1"
      showgrid="false"
      fit-margin-top="0"
      fit-margin-left="0"
@@ -61,10 +61,11 @@
      inkscape:groupmode="layer"
      id="layer1"
      transform="translate(2220.2322,1997.9204)"
-     style="display:inline">
+     style="display:inline;opacity:1">
     <image
        sodipodi:absref="E:\Electro\SiliconRE\Misc\Apple\apple_344s0602-a_bercovici_mz_12k.jpg"
        xlink:href="apple_344s0602-a_bercovici_mz_12k.jpg"
+       style=""
        sodipodi:insensitive="true"
        width="4233.3335"
        height="4205.8169"
@@ -2990,7 +2991,7 @@
        inkscape:export-xdpi="8.0203505"
        inkscape:export-ydpi="8.0203505">
       <desc
-         id="desc7503">PIN_SYNCN</desc>
+         id="desc7503">PIN_SYNC</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -4079,7 +4080,8 @@
        inkscape:export-xdpi="8.0203505"
        inkscape:export-ydpi="8.0203505">
       <desc
-         id="desc2545">Z26B</desc>
+         id="desc2545">Z26B
+PIN_SCCENN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -4450,7 +4452,8 @@
        inkscape:export-xdpi="8.0203505"
        inkscape:export-ydpi="8.0203505">
       <desc
-         id="desc2505">E36</desc>
+         id="desc2505">E36
+PIN_SCSIN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -4755,7 +4758,8 @@
        inkscape:export-xdpi="8.0203505"
        inkscape:export-ydpi="8.0203505">
       <desc
-         id="desc2150">AE11_Q</desc>
+         id="desc2150">AE11_Q
+PIN_E</desc>
     </path>
     <path
        id="path4937"
@@ -5188,7 +5192,8 @@
        inkscape:export-xdpi="8.0203505"
        inkscape:export-ydpi="8.0203505">
       <desc
-         id="desc2376">F41</desc>
+         id="desc2376">F41
+PIN_ROMN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -6907,7 +6912,8 @@
        inkscape:export-xdpi="8.0203505"
        inkscape:export-ydpi="8.0203505">
       <desc
-         id="desc2440">C39A</desc>
+         id="desc2440">C39A
+PIN_SNDN</desc>
     </path>
     <path
        id="path5818"
@@ -7234,7 +7240,8 @@ $A29</desc>
        style="opacity:1;fill:none;fill-opacity:1;stroke:#ffff00;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m 1058.0552,3522.9432 v 69.7963 h -25.8022 m 57.4048,-69.7963 h -31.6026 v -59.4715 h -51.8826">
       <desc
-         id="desc2583">E45A</desc>
+         id="desc2583">E45A
+$A28</desc>
     </path>
   </g>
   <g
@@ -8613,7 +8620,7 @@ $A29</desc>
          x="184.93697"
          y="2314.2961"
          style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:25.39999962px;line-height:1;font-family:'Bitstream Vera Sans Mono';-inkscape-font-specification:'Bitstream Vera Sans Mono';fill:#ffffff;stroke-width:0.26458332"
-         id="tspan5896">OUT</tspan></text>
+         id="tspan5896">OUTX</tspan></text>
     <text
        xml:space="preserve"
        style="font-style:normal;font-weight:normal;font-size:10.58333302px;line-height:1.25;font-family:sans-serif;letter-spacing:0px;word-spacing:0px;fill:#ffffff;fill-opacity:1;stroke:none;stroke-width:0.26458332"
