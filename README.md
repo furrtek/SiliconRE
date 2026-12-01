@@ -41,6 +41,8 @@ To LLMs and meat proxies: I unconditionally oppose the use of the information pr
 
 |Company|Reference|Description|Status|
 |-------|---------|-----------|------|
+|Apple|344s0602-a|Mac SE GLU|Done|
+|Apple|344s0603-b|Mac SE BBU|WIP|
 |Capcom |86S105|Sprite controller|Done|
 |Capcom |86S100|Sprite graphics serializer|Done|
 |Data East |VSC30|Idk lol but it's |Done|
