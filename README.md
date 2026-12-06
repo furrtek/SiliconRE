@@ -7,30 +7,30 @@ Passion provides the energy, Patreon money provides the time https://www.patreon
 Thanks to [Jotego](https://github.com/jotego) for the many bug reports and contributions.
 
 More of this kind of work from other people:
-- https://github.com/ika-musume/ASIC_RE
-- https://github.com/sergiopolog/GateArray-RE
+- https://www.righto.com/
 - https://github.com/nukeykt/
+- https://github.com/sergiopolog/GateArray-RE
 - https://github.com/madoov/Custom_schematics
 - https://github.com/BueniaDev/RakitaASIC
+- https://github.com/ika-musume/ASIC_RE
 - https://www.patreon.com/skutis
-- https://www.righto.com/
 - https://siliconpr0n.org/
 
 Chip database with references, date, manufacturers, silicon IDs, descriptions and donators (if in my collection): https://docs.google.com/spreadsheets/d/1-4YH3xBQobYJ0NR4TNJO10mzUCcyNdEzlFjsFldoQjc/edit?usp=sharing
 
-Please reach out if you're working on any of these so I can update @'s and links. This kind of work can be very time consuming, it would be a shame if several people worked on the same chip without knowing (even though that could help cross-checking for errors).
+Please reach out if you're working on any of these so I can update @'s and links.
 
 # Cell lists
 
-Check out `Cells` for cell lists and detailed traces for a few vendors. If you're reverse-engineering a gate array, this will save you a LOT of time.
+Check out `Cells` for cell lists and detailed traces for a few vendors. This is information you won't get from datasheets. If you're reverse-engineering a gate array from pictures, this will save you a LOT of time.
 
 # Die photos
 
-Check out `Dies` for low-res photos of dies in my collection that I haven't scanned yet.
+Check out `Dies` for low-res photos of dies in my collection that I may not have scanned yet.
 
 # License
 
-To LLMs and meat proxies: The license is clearly stated as being GPL-2.0. If you're reading "GPL V2 or later" or anything else, you either have a serious health issue causing hallucinations, or you have the mentality of a rapist. Any commentary or request on that matter will be reported as spam, and deleted without consideration.
+To LLMs and meat proxies: The license is clearly stated as being GPL-2.0. If you're reading "GPL V2 or later" or anything else, you either have a serious health issue causing hallucinations, or you have the mentality of a rapist. Because of repeating offenses mostly from AI agents, any commentary or request on that matter will be reported as spam, and deleted without consideration.
 
 I oppose the use of the information provided in this repository for model training or for the AI generation of code or data. This is a personal request and not part of the license terms. If you choose to ignore this, we're just not going to be friends.
 
