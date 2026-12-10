@@ -59,9 +59,9 @@
      borderopacity="1.0"
      inkscape:pageopacity="0.0"
      inkscape:pageshadow="2"
-     inkscape:zoom="0.0625"
-     inkscape:cx="8511.5064"
-     inkscape:cy="9548.2938"
+     inkscape:zoom="0.70710678"
+     inkscape:cx="13367.31"
+     inkscape:cy="8675.0523"
      inkscape:document-units="mm"
      inkscape:current-layer="layer6"
      showgrid="false"
@@ -4034,7 +4034,7 @@
        id="path14961"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16104">PIN_ASN_OUT</desc>
+         id="desc16104">PIN_ASN2</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -4129,7 +4129,7 @@
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m 931.15818,1407.5475 h 58.58632 v -18.5209 h 49.8928 47.625 v -310.6964 l 53.8238,0"
+       d="m 931.15818,1407.5475 h 58.58632 v -18.5209 h 49.8928 47.625 v -310.6964 h 53.8238"
        id="path15009"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccc">
@@ -4439,7 +4439,8 @@
     <path
        id="path15212"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m 434.1195,-785.47036 v -118.30655 h 24.19046 m -173.49107,400.27678 h 6.04763 l -0.75597,-280.45833 144.00895,-0.75595 v 5.66964 h 54.05059">
+       d="m 434.1195,-785.47036 v -118.30655 h 24.19046 m -173.49107,400.27678 h 6.04763 l -0.75597,-280.45833 144.00895,-0.75595 v 5.66964 h 54.05059"
+       inkscape:connector-curvature="0">
       <desc
          id="desc16561">V9_QN</desc>
     </path>
@@ -5201,7 +5202,8 @@ M32_QN</desc>
        d="m 1410.81,754.40462 h 23.4345 M 673.00044,802.4076 h -23.43451 v 328.8393 h 24.56844 83.91072 v -11.7173 h 232.83333 v -113.3928 h 35.15178 20.0327 l -0.3779,-449.03576 h 65.3898 54.0506 v -6.0476 l 244.9286,-0.37799 1.1339,239.63691 h 23.0566"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16301">AA37</desc>
+         id="desc16301">AA37
+$A20</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -5561,7 +5563,7 @@ L23</desc>
        id="path15954"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16085">PIN_BERRN_OUT</desc>
+         id="desc16085">PIN_BERRN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -5594,7 +5596,7 @@ L23</desc>
        id="path15962"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16106">PIN_ASN_IN</desc>
+         id="desc16106">PIN_ASN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#ff00ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -5614,7 +5616,7 @@ L23</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#ff00ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m -1505.6544,-539.78584 652.38701,-0.37798 -1.51191,611.187505 54.0506,0"
+       d="m -1505.6544,-539.78584 652.38701,-0.37798 -1.51191,611.187505 h 54.0506"
        id="path15974"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cccc">
@@ -5932,7 +5934,7 @@ M15B</desc>
        id="path16098"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16520">AB20_QN</desc>
+         id="desc16520">AB19_QN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -6147,7 +6149,7 @@ K17_QN</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m 464.73555,-976.04596 h 54.05062 l -0.37798,-185.51074 83.9107,0"
+       d="m 464.73555,-976.04596 h 54.05062 l -0.37798,-185.51074 h 83.9107"
        id="path16214"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="cccc">
@@ -6330,7 +6332,8 @@ K17_QN</desc>
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccccccccccccccc">
       <desc
-         id="desc16292">W42</desc>
+         id="desc16292">W42
+$A22</desc>
     </path>
     <path
        id="path16298"
@@ -6720,7 +6723,7 @@ K17_QN</desc>
        id="path16478"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16128">PIN_LDSN</desc>
+         id="desc16128">PIN_54</desc>
     </path>
     <path
        id="path16480"
@@ -7052,7 +7055,10 @@ K17_QN</desc>
        id="path16622"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m -51.201942,802.02962 h 23.8125 V 940.36889 M 140.05402,921.4701 H 86.003433 v 18.52083 H 26.661175 -27.011458 v 71.81547 H 68.23854"
-       inkscape:connector-curvature="0" />
+       inkscape:connector-curvature="0">
+      <desc
+         id="desc16649">N34</desc>
+    </path>
     <path
        id="path16624"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -7078,14 +7084,6 @@ K17_QN</desc>
        d="m -1147.7109,-581.7412 h 35.5298 v 18.14286 l 378.73215,-0.37798 -0.37798,520.851189 h 40.06548"
        id="path16630"
        inkscape:connector-curvature="0" />
-    <path
-       id="path16634"
-       style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="M -895.97871,70.645701 V 201.80344 m 167.44344,-251.354162 h -58.96427 V -60.512039 H -895.97871 V 71.023685 h -6.80357 m 6.80357,131.157715 h 101.67559 59.72025 v 6.42562 h 11.71725 72.57143 v 18.52083 l 550.711308,0.75594 v -13.22917 h 17.764892 m -640.29166,125.48809 h -65.76787 v -6.0476 h -6.04761 -102.05355 l -5e-5,-131.91369 h -6.80358 m -107.34519,395.36309 h 6.0476 V 465.25285 h 100.91964 7.18155 V 334.09511 h -6.42559 m -35.52975,-784.30058 h -54.0506 v -6.80358 h -17.38695 -71.8154 v 145.06725 h -78.9971 l -5.4788,0.40971 v 124.77599 h 11.9044 42.1822 v 125.110136 l 209.1218,0.735298 5.87103,0.02064"
-       inkscape:connector-curvature="0">
-      <desc
-         id="desc16201">COM6</desc>
-    </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
        d="m -902.4043,137.54747 h 12.4732 V 89.166534 h 107.72323 v 12.473196 h 48.75892 v -7.181529 h 106.96726 l 0.31523,-5.126196 h 41.64014"
@@ -7226,7 +7224,7 @@ K17_QN</desc>
        sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccc">
       <desc
          id="desc16347">COM21
-L29</desc>
+L29_Q</desc>
     </path>
     <path
        id="path16714"
@@ -7302,7 +7300,8 @@ L29</desc>
        d="m 1081.2147,748.35698 v 371.92862 m 0,203.3512 h 72.1935 v 71.8154 h 60.0982 m -174.247,-275.1666 h 41.9553 v 203.3512 h -42.3333 M 1512.4855,341.65462 V 137.92546 h 66.1459 18.1428 l -0.3779,-509.13392 h -18.1429 M 1512.8635,538.9582 V 342.03261 h 23.0566 m -23.0566,382.5119 V 539.71414 h 41.9554 M 500.64329,724.92247 h 17.38691 v -42.71129 l 413.12798,0.75594 h 47.625 v 65.38989 h 60.47622 41.9553 v -24.19048 l 455.4613,0.75594"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16267">AF30A</desc>
+         id="desc16267">AF30A
+$AS1</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -7359,7 +7358,8 @@ L29</desc>
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccccccccccccccccccccccccc">
       <desc
-         id="desc16269">AF30B</desc>
+         id="desc16269">AF30B
+$AS2</desc>
     </path>
     <path
        id="path16758"
@@ -7394,12 +7394,13 @@ L29</desc>
        id="path16766"
        inkscape:connector-curvature="0" />
     <path
-       style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m -399.31799,658.39868 h -47.24704 V 328.80344 l -275.9226,0.37796"
        id="path16768"
-       inkscape:connector-curvature="0">
+       style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
+       d="m -399.31799,658.39868 h -47.24704 V 328.80344 l -275.39343,0.37796 v 10.93302 M -895.97871,70.645701 V 201.80344 m 167.44344,-251.354162 h -58.96427 V -60.512039 H -895.97871 V 71.023685 h -6.80357 m 6.80357,131.157715 h 101.67559 59.72025 v 6.42562 h 11.71725 72.57143 v 18.52083 l 550.711308,0.75594 v -13.22917 h 17.764892 m -640.29166,125.48809 h -65.76787 v -6.0476 h -6.04761 -102.05355 l -5e-5,-131.91369 h -6.80358 m -107.34519,395.36309 h 6.0476 V 465.25285 h 100.91964 7.18155 V 334.09511 h -6.42559 m -35.52975,-784.30058 h -54.0506 v -6.80358 h -17.38695 -71.8154 v 145.06725 h -78.9971 l -5.4788,0.40971 v 124.77599 h 11.9044 42.1822 v 125.110136 l 209.1218,0.735298 5.87103,0.02064"
+       inkscape:connector-curvature="0"
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccc">
       <desc
-         id="desc16432">K29_Q</desc>
+         id="desc16652">K29_Q</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -7579,7 +7580,8 @@ G7</desc>
     <path
        id="path16836"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#ff0000;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m 446.5927,-252.14596 -149.67857,0.75594 m -0.37796,58.58632 v 72.57142 h -48.00298 -12.85118 v 59.689242 h 48.08787 m 13.14425,-191.602922 v 59.72024 h -12.4732 m -48.38097,-196.92559 v 72.19344 h 12.09524 48.00299 v 65.76785 h -47.24702 m 202.9732,-1.88987 v -64.25596 h 12.47322 m -72.19346,137.96131 h 53.67263 v -72.19344 h 17.38689 m 0.75596,131.91368 h -18.14285 v -59.72024 h 11.33928 m 55.18451,-269.87499 v -65.76786 h -11.33927 m 71.05951,66.5238 h -107.7232 m 95.25,64.63395 v -63.87799 m -107.72322,129.64584 v -65.01191 h 12.47322 108.47917 m -276.67857,-72.19344 h -11.3393 -48.75893 v 66.14583 h 48.38097 m -35.1518,-59.72024 h 47.625 v -48.75893 h 52.16072 M 213.15462,11.303444 h 35.37857 m -36.13451,66.52379 h 36.13451 m -1.13395,66.145856 H 212.02069 V 12.059398 -18.934647 -54.162039 h 23.66132 v -5.972004 m 54.80653,-256.645847 v 4.91369 h 59.34226" />
+       d="m 446.5927,-252.14596 -149.67857,0.75594 m -0.37796,58.58632 v 72.57142 h -48.00298 -12.85118 v 59.689242 h 48.08787 m 13.14425,-191.602922 v 59.72024 h -12.4732 m -48.38097,-196.92559 v 72.19344 h 12.09524 48.00299 v 65.76785 h -47.24702 m 202.9732,-1.88987 v -64.25596 h 12.47322 m -72.19346,137.96131 h 53.67263 v -72.19344 h 17.38689 m 0.75596,131.91368 h -18.14285 v -59.72024 h 11.33928 m 55.18451,-269.87499 v -65.76786 h -11.33927 m 71.05951,66.5238 h -107.7232 m 95.25,64.63395 v -63.87799 m -107.72322,129.64584 v -65.01191 h 12.47322 108.47917 m -276.67857,-72.19344 h -11.3393 -48.75893 v 66.14583 h 48.38097 m -35.1518,-59.72024 h 47.625 v -48.75893 h 52.16072 M 213.15462,11.303444 h 35.37857 m -36.13451,66.52379 h 36.13451 m -1.13395,66.145856 H 212.02069 V 12.059398 -18.934647 -54.162039 h 23.66132 v -5.972004 m 54.80653,-256.645847 v 4.91369 h 59.34226"
+       inkscape:connector-curvature="0" />
     <path
        id="path16840"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -7667,7 +7669,8 @@ G7</desc>
     <path
        id="path16870"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="M -254.55312,89.544518 H -3.9548997 v 18.142852 l 335.2648597,0.37798 v -215.8244 h 54.65538 v -5.62236 m 180.06784,-138.76455 h -54.05059 v 60.0982 H 500.26534 398.58972 v 78.24107 h -11.71726">
+       d="M -254.55312,89.544518 H -3.9548997 v 18.142852 l 335.2648597,0.37798 v -215.8244 h 54.65538 v -5.62236 m 180.06784,-138.76455 h -54.05059 v 60.0982 H 500.26534 398.58972 v 78.24107 h -11.71726"
+       inkscape:connector-curvature="0">
       <desc
          id="desc16574">T19_Q</desc>
     </path>
@@ -7678,7 +7681,7 @@ G7</desc>
        inkscape:connector-curvature="0" />
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m 925.41294,-58.622147 -65.31428,0 V -251.39002 H 781.85759 674.51235 614.41413 v 11.71726 h -6.17336 -317.75223 v 113.39287 h -6.04761"
+       d="M 925.41294,-58.622147 H 860.09866 V -251.39002 H 781.85759 674.51235 614.41413 v 11.71726 h -6.17336 -317.75223 v 113.39287 h -6.04761"
        id="path16874"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccccccc">
@@ -7686,22 +7689,14 @@ G7</desc>
          id="desc16548">Z17_Q</desc>
     </path>
     <path
-       style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m -471.13347,400.99688 h 30.61608 v 48.38097 l 245.68451,-0.60478"
-       id="path16880"
-       inkscape:connector-curvature="0"
-       sodipodi:nodetypes="cccc">
-      <desc
-         id="desc16641">Y31?</desc>
-    </path>
-    <path
        id="path16882"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#ff00ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m -27.011458,460.33914 v -6.42559 l -164.797612,0 m -992.18753,748.77085 h 23.4346 60.0982 l 0.3779,-389.69347 h 197.30362 7.18156 v 6.4256 h 155.3482 v -6.80358 l 310.69642,0.75594 v 54.42858 h 19.65478 5.29163 v -4.91367 h 83.53274 M -87.109657,724.16653 h 11.339274 m -12.095241,95.62798 V 675.78556 h 6.425591 54.428575 V 543.49389 M -189.9192,1263.5385 h -17.38691 v -132.3673 h -89.20236 -24.56847 V 862.5058 h 233.5893 v -42.33333 h 12.473199 M 349.45284,208.98497 H 332.44389 V 196.88973 H 104.90222 V 461.09511 H 32.330799 -27.011458 v 82.77677 h 53.672633 77.485105 v 54.05059 l 323.92559,0.75597 v -5.29167 h 83.91072 l 1.37356,5.12617 h 106.34964 v -5.57975 h 102.05358 v 11.79285 h 83.53274 24.56844 V 1240.104 l 652.76485,-0.378 v 11.7173 h 95.628 m -2761.872,136.8274 h 83.1548 v 137.5833 h 47.7314 108.51139 46.35241 v -137.9613 h 162.52978 v 5.2917 h 6.80355 m -648.60703,-191.256 h 54.8064 v -5.6696 h 137.9614 v 197.3036 h -84.2887"
+       d="m -27.011458,460.33914 v -6.42559 H -194.71949 m -989.27711,748.77085 h 23.4346 60.0982 l 0.3779,-389.69347 h 197.30362 7.18156 v 6.4256 h 155.3482 v -6.80358 l 310.69642,0.75594 v 54.42858 h 19.65478 5.29163 v -4.91367 h 83.53274 M -87.109657,724.16653 h 11.339274 m -12.095241,95.62798 V 675.78556 h 6.425591 54.428575 V 543.49389 M -189.9192,1263.5385 h -17.38691 v -132.3673 h -89.20236 -24.56847 V 862.5058 h 233.5893 v -42.33333 h 12.473199 M 349.45284,208.98497 H 332.44389 V 196.88973 H 104.90222 V 461.09511 H 32.330799 -27.011458 v 82.77677 h 53.672633 77.485105 v 54.05059 l 323.92559,0.75597 v -5.29167 h 83.91072 l 1.37356,5.12617 h 106.34964 v -5.57975 h 102.05358 v 11.79285 h 83.53274 24.56844 V 1240.104 l 652.76485,-0.378 v 11.7173 h 95.628 m -2761.872,136.8274 h 83.1548 v 137.5833 h 47.7314 108.51139 46.35241 v -137.9613 h 162.52978 v 5.2917 h 6.80355 m -648.60703,-191.256 h 54.8064 v -5.6696 h 137.9614 v 197.3036 h -84.2887 m 797.52973,-992.56552 h 30.61608 v 48.38097 l 245.68451,-0.60478 0.11339,5.14048"
        inkscape:connector-curvature="0"
-       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc">
+       sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc">
       <desc
-         id="desc16249">Y31</desc>
+         id="desc16655">Y31
+C8M</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#0000ff;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
@@ -7729,7 +7724,7 @@ M32_Q</desc>
     </path>
     <path
        style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="m 492.70579,599.43438 -52.1607,0 v -13.22917 h -35.90774 v 6.80358 h -55.18451 -23.8125 l 0.37796,-323.54761 h -47.625 -48.75893 v 18.14285 h -52.91666 -47.625 v 48.38094 H 68.994508 l -210.154778,-1.13392 v -6.04761 h -6.04761 -48.00298 v 102.05357 h -215.44643 v -6.04763 h -95.25"
+       d="m 492.70579,599.43438 h -52.1607 v -13.22917 h -35.90774 v 6.80358 h -55.18451 -23.8125 l 0.37796,-323.54761 h -47.625 -48.75893 v 18.14285 h -52.91666 -47.625 v 48.38094 H 68.994508 l -210.154778,-1.13392 v -6.04761 h -6.04761 -48.00298 v 102.05357 h -215.44643 v -6.04763 h -95.25"
        id="path16890"
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccccccccccccccccccc">
@@ -7788,7 +7783,7 @@ M32_Q</desc>
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccccc">
       <desc
-         id="desc16518">AB20_Q</desc>
+         id="desc16518">AB19_Q</desc>
     </path>
     <path
        id="path16934"
@@ -7817,7 +7812,8 @@ M32_Q</desc>
        d="M 722.51533,922.98201 H 894.4945 M 722.13735,945.28257 V 814.12486 h -6.42559 m 0,131.15774 h 6.42559 v 180.2946 h -6.04763 -90.71428 v 18.5209 H 607.61055 506.31294 M 445.83676,790.69034 248.91117,789.93438 M 505.557,1208.732 506.69093,987.99389 H 463.97961 446.21472 V 789.93438 h 17.76489 m 35.90774,418.79762 h 5.66965 v 120.9524 h -17.76489"
        inkscape:connector-curvature="0">
       <desc
-         id="desc16290">V42</desc>
+         id="desc16290">V42
+$A23</desc>
     </path>
     <path
        id="path17003"
@@ -7834,7 +7830,9 @@ M32_Q</desc>
        inkscape:connector-curvature="0"
        sodipodi:nodetypes="ccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc">
       <desc
-         id="desc16181">COM2</desc>
+         id="desc16181">COM2
+A45
+C16M_BUF</desc>
     </path>
     <path
        id="path17073"
@@ -7948,7 +7946,8 @@ X19_Q</desc>
     <path
        id="path1355"
        style="opacity:1;fill:none;fill-opacity:1;stroke:#800080;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       d="M -75.014441,-1239.7977 H 9.2742668 v -54.0506 H 62.342115 M 218.67305,-198.85131 218.2951,-580.45608 M 69.372465,136.79153 h 12.095242 l -0.755941,-335.26488 137.583334,0.37798 v 17.76489 h 24.56844 M 242.1076,-581.21203 H 110.94986 l -0.37799,-718.68387 H 62.56889 v 5.9437">
+       d="M -75.014441,-1239.7977 H 9.2742668 v -54.0506 H 62.342115 M 218.67305,-198.85131 218.2951,-580.45608 M 69.372465,136.79153 h 12.095242 l -0.755941,-335.26488 137.583334,0.37798 v 17.76489 h 24.56844 M 242.1076,-581.21203 H 110.94986 l -0.37799,-718.68387 H 62.56889 v 5.9437"
+       inkscape:connector-curvature="0">
       <desc
          id="desc16608">P1_Q</desc>
     </path>
@@ -7993,13 +7992,6 @@ X19_Q</desc>
       <desc
          id="desc16623">P9_Q</desc>
     </path>
-    <ellipse
-       style="opacity:1;fill:none;fill-opacity:1;stroke:#ffff00;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter;stroke-miterlimit:4;stroke-dasharray:none;stroke-dashoffset:0;stroke-opacity:1;paint-order:markers fill stroke"
-       id="path16643"
-       cx="-194.69568"
-       cy="451.76855"
-       rx="7.1437497"
-       ry="6.8791666" />
   </g>
   <g
      inkscape:groupmode="layer"
